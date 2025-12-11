@@ -1,0 +1,13 @@
+# Python缓存文件
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+# 测试报告
+test_report.html
+test_report.html/assets/
+
+# 其他无用文件
+.DS_Store
+*.log

@@ -1,0 +1,34 @@
+# 简单接口测试小项目
+一个基于 Python + requests 的接口测试demo，支持发送 HTTP 请求、解析响应、输出测试结果，适合入门学习或快速搭建基础接口测试脚本。
+
+## 功能特点
+- 支持 GET/POST 接口请求
+- 自动解析 JSON 响应
+- 输出清晰的测试日志（状态码、响应内容）
+- 容错处理（超时、JSON 解析失败、服务端报错）
+
+## 环境准备
+1. 安装 Python 3.6+（推荐 3.8+）
+2. 克隆本仓库：
+   ```bash
+   git clone https://github.com/你的用户名/你的仓库名.git
+   cd api-auto-test-demo
+
+
+安装依赖
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+
+运行单个测试脚本：
+python test_api.py
+
+
+用 pytest 运行并生成测试报告：
+pytest test_api.py -v --html=test_report.html
+
+
+项目结构：
+api-auto-test-demo/
+├── test_api.py       # 核心测试脚本
+├── requirements.txt  # 依赖清单
+└── README.md         # 项目说明文档
